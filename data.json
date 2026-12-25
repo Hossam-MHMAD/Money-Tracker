@@ -1,0 +1,28 @@
+{
+  "user_data": {
+    "savings": {
+      "faisal": 0.0,
+      "easypay": 0.0,
+      "wallet": 0.0,
+      "envelope": 0.0
+    },
+    "wants": {
+      "faisal": 0.0,
+      "easypay": 0.0,
+      "wallet": 0.0,
+      "envelope": 0.0
+    },
+    "needs": {
+      "faisal": 0.0,
+      "easypay": 0.0,
+      "wallet": 0.0,
+      "envelope": 0.0
+    }
+  },
+  "user_expenses": [
+    
+  ],
+  "user_incomes": [
+
+  ]
+}

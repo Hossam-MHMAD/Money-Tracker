@@ -106,3 +106,17 @@ table thead tr th {
 table tbody tr td {
   border-bottom: 2px solid #212121;
 }
+
+
+@media (max-width: 767px) {
+  table tr * {
+    padding: 10px;
+  }
+}
+
+
+@media (max-width: 550px) {
+  table tr * {
+    padding: 5px;
+  }
+}
