@@ -11,6 +11,13 @@ body {
   padding: 10px;
 }
 
+p.warnings-msg {
+  font-size: 30px;
+  color: rgb(179, 0, 0);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
 .page-container {
   margin: 50px auto;
   max-width: 800px;
