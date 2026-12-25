@@ -7,7 +7,7 @@
 body {
   background-color: #212121;
   color: white;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive, sans-serif;
   padding: 10px;
 }
 
@@ -79,4 +79,30 @@ button.expense {
   padding: 10px;
   margin-bottom: 10px;
   border-radius: 15px;
+}
+
+.expenses-container h2,
+.incomes-container h2 {
+  text-align: center;
+  margin: 30px 0px 15px 0px;
+}
+
+table {
+  width: 100%;
+  background-color: #343a40;
+  border-radius: 5px;
+  border-collapse: collapse;
+}
+
+table tr * {
+  padding: 20px;
+  text-align: center;
+}
+
+table thead tr th {
+  border-bottom: 4px solid #212121;
+}
+
+table tbody tr td {
+  border-bottom: 2px solid #212121;
 }
