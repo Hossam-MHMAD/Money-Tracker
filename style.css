@@ -115,6 +115,93 @@ table tbody tr td {
 }
 
 
+.popups-container {
+  width: 100%;
+  height: 100vb;
+  position: fixed;
+  left: 0px;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.popups-container.open {
+  /* Visible state */
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.expenses-popup {
+  background-color: #171717;
+  max-width: 450px;
+  min-width: 330px;
+  border: 1px solid #2E2E2E;
+  border-radius: 10px;
+  padding: 10px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expenses-popup input {
+  outline: none;
+  border: none;
+  background-color: #0F0F0F;
+  padding: 10px;
+  border: 1px solid #2E2E2E;
+  border-radius: 10px;
+  color: white;
+}
+
+.expenses-popup .currency {
+  display: inline;
+  background-color: #1b233d;
+  padding: 6px;
+  border-radius: 20px;
+}
+
+.amount input {
+  width: 80%;
+}
+
+.choices {
+  padding-top: 30px;
+  margin-top: 50px;
+  position: relative;
+  border-top: 1px solid #2E2E2E;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.choices h2 {
+  position: absolute;
+  top: -30px;
+  left: 0px;
+  border: 1px solid #2E2E2E;
+  border-radius: 5px;
+  background-color: #171717;
+  padding: 3px 6px;
+}
+
+.choices label {
+  border: 1px solid #212121;
+  background-color: #0f0f0f;
+  padding: 10px;
+  border-radius: 5px;
+  min-width: 150px;
+  flex: 1;
+}
+
+
 @media (max-width: 767px) {
   table tr * {
     padding: 10px;
@@ -125,5 +212,6 @@ table tbody tr td {
 @media (max-width: 550px) {
   table tr * {
     padding: 5px;
+    font-size: 12px;
   }
 }

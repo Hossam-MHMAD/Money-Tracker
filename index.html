@@ -71,7 +71,7 @@
       <div class="card needs">
         <div class="header">
           <button class="income">+</button>
-          <h1>Savings</h1>
+          <h1>Needs</h1>
           <button class="expense">-</button>
         </div>
         <div class="storage-options">
@@ -207,6 +207,59 @@
         </tr> -->
       </table>
 
+    </div>
+
+    <div class="popups-container open">  <!-- open just for now-->
+      <div class="expenses-popup">
+
+        <div class="amount">
+          <input type="number" placeholder="Amount">
+          <p class="currency">L.E</p>
+        </div>
+
+        <input type="text" class="place" placeholder="Place" maxlength="30">
+        <input type="text" class="product-name" placeholder="Product Name">
+        
+        <div class="category-choices choices">
+          <h2>Category</h2>
+          <label class="savings">
+            <input type="radio" name="cat-choice">
+            Savings
+          </label>
+          <label class="wants">
+            <input type="radio" name="cat-choice">
+            Wants
+          </label>
+          <label class="Needs">
+            <input type="radio" name="cat-choice">
+            Needs
+          </label>
+        </div>
+
+        <div class="storage-choices choices">
+          <h2>Storage</h2>
+          <label class="faisal">
+            <input type="radio" name="choice">
+            Faisal
+          </label>
+          <label class="easypay">
+            <input type="radio" name="choice">
+            Easypay
+          </label>
+          <label class="wallet">
+            <input type="radio" name="choice">
+            Wallet
+          </label>
+          <label class="envelope">
+            <input type="radio" name="choice">
+            Envelope
+          </label>
+        </div>
+
+      </div>
+      <div class="incomes-popup">
+
+      </div>
     </div>
 
   </div>

@@ -19,6 +19,8 @@ async function load_data() {
     warning_msg.textContent = "Cant Load data.json!!";
   }
 
+  warning_msg.textContent = ""; // reset
+
   const data = await response.json();
 
   const user_data = data.user_data;
